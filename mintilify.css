@@ -1,0 +1,177 @@
+:root {
+  font-family: Inter, sans-serif;
+  font-feature-settings:
+    "liga" 1,
+    "calt" 1; 
+}
+@supports (font-variation-settings: normal) {
+  :root {
+    font-family: InterVariable, sans-serif;
+  }
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  height: 100vh;
+  background-image: url(https://www.mintlify.com/hero/bg-dark.svg);
+  background-repeat: no-repeat;
+  background-size: 101%;
+  background-position: center;
+  background-color: #000000;
+}
+nav {
+  background: rgba(255, 255, 255, 0);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  display: flex;
+  justify-content: center;
+  padding: 8px;
+}
+.navbar {
+  display: flex;
+  width: 70%;
+
+  justify-content: space-between;
+  /* border: 2px solid black; */
+  /* margin: 10px auto; */
+  align-items: center;
+}
+.photo {
+  margin-right: 80px;
+  /* border: 2px solid black; */
+}
+.photo img {
+  width: 130px;
+}
+.navlink {
+  /* border: 2px solid black; */
+  margin-right: 0px;
+}
+.navlink a {
+  color: lab(100 0 0);
+  font-size: 15px;
+  margin: 0px auto;
+  padding: 8px 10px 8px 10px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: 0.6s ease;
+}
+.button {
+  /* border: 2px solid black; */
+  margin-left: 0px;
+}
+.button button {
+  color: lab(100 0 0);
+  background-color: transparent;
+  font-size: 15px;
+  border-radius: 5px;
+  padding: 8px 15px 8px 15px;
+  margin: 6px;
+  margin-left: 0px;
+  border: none;
+  color: white;
+  /* border: 1px solid rgba(255, 255, 255, 0.2); */
+  border-radius: 25px;
+
+  /* Glass Effect */
+  background: rgba(255, 255, 255, 0.041);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+
+  cursor: pointer;
+  transition: 0.6s ease;
+}
+.navlink a:hover {
+  color: white;
+  /* border: 1px solid rgba(255, 255, 255, 0.2); */
+  border-radius: 25px;
+
+  /* Glass Effect */
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+.hero-section {
+  display: flex;
+  /* border: 2px solid black; */
+  width: 60%;
+  margin: 70px auto;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.hero-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+.hero-section .heading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  color: lab(100 0 0);
+  font-size: 30.64px;
+  text-align: center;
+}
+.hero-section .para {
+  display: flex;
+  width: 46%;
+  justify-content: center;
+  text-align: center;
+  color: lab(100 0 0);
+  margin: 25px;
+  font-size: 18px;
+}
+.search-bar {
+  background: rgba(255, 252, 252, 0);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  margin: 6px 0 0;
+  padding: 3px;
+  border: 2px solid rgba(255, 255, 255, 0.219);
+  border-radius: 35px;
+  width: 43%;
+
+}
+.it
+{
+  display: flex;
+  justify-content: space-between  ;
+}
+.search-bar input {
+  width: 250.8*32;
+  padding: 0px 12px;
+  font-size: 15px;
+  background-color: transparent;
+  border: none;
+}
+.search-bar input::placeholder
+{
+  color: lab(100% 0.01 -0.01 / 0.671);
+}
+.search-bar button
+{
+  background-color: lab(100 0 0);
+  border: none;
+  padding: 7.5px 15px;
+  border-radius: 15px;
+}
+.card
+{
+  /* border: 2px solid white; */
+  display: flex;
+  justify-content: center;
+  margin-top: 110px;
+}
+.card img
+{
+  /* border: 2px solid black; */
+  border-radius: 25px;
+  /* box-shadow: 4px 4px 5px rgb(19, 19, 19); */
+}
+
